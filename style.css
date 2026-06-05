@@ -57,7 +57,7 @@
 }
 
 .hero-section {
-    height: 350px;
+    height: 70vh;
     background-color: #F0F6F4;
     display: flex;
     justify-content: center;
@@ -69,7 +69,6 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin-left: 150px;
 }
 
 .hero-heading {
